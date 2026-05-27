@@ -1,0 +1,212 @@
+:root {
+    --indigo-dark: #120e54;
+    --purple-mid: #251662;
+    --purple-light: #ab96ff;
+    --synth-pink: #ff75c3;
+    --neon-blue: #00f0ff;
+    --neon-green: #39ff14;
+}
+
+body {
+    background-color: var(--indigo-dark);
+    color: #ffffff;
+    font-family: 'Rajdhani', sans-serif;
+    letter-spacing: 1px;
+    font-size: 1.15rem;
+    overflow-x: hidden;
+}
+
+.pixel-font, .navbar-brand, .main-title, .theme-label {
+    font-family: 'Press Start 2P', monospace;
+}
+
+.custom-navbar {
+    background-color: #0b073e !important;
+    border-bottom: 3px solid var(--synth-pink);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.1rem;
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 8px var(--neon-blue);
+}
+
+.nav-link {
+    color: var(--purple-light) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--synth-pink) !important;
+    text-shadow: 0 0 8px var(--synth-pink);
+}
+
+.custom-toggler {
+    border-color: var(--synth-pink) !important;
+    background-color: rgba(255, 117, 195, 0.2);
+}
+
+.hero-section {
+    background: linear-gradient(180deg, #120e54 0%, #251662 100%);
+}
+
+.main-title {
+    color: #ffffff;
+    text-shadow: 3px 3px 0px var(--synth-pink), 6px 6px 0px rgba(0,0,0,0.4);
+    margin-bottom: 20px;
+}
+
+.subtitle-text {
+    color: var(--purple-light);
+    font-weight: 500;
+}
+
+.theme-card {
+    background-color: rgba(37, 22, 98, 0.7) !important;
+    border: 2px solid var(--purple-light) !important;
+    border-radius: 0px; 
+    box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.theme-card:hover {
+    transform: translate(-4px, -4px);
+    border-color: var(--synth-pink) !important;
+    box-shadow: 9px 9px 0px var(--synth-pink);
+}
+
+.card-heading {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.95rem;
+    color: var(--neon-blue);
+    margin-bottom: 15px;
+}
+
+.text-light-purple {
+    color: #e2b2ff;
+}
+
+.btn {
+    border-radius: 0px !important; 
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.btn-neon-primary {
+    background-color: var(--synth-pink);
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    box-shadow: 4px 4px 0px var(--neon-blue);
+}
+
+.btn-neon-primary:hover {
+    background-color: #e05ca9;
+    color: #ffffff;
+    transform: translateY(2px);
+    box-shadow: 2px 2px 0px var(--neon-blue);
+}
+
+.btn-neon-secondary {
+    background-color: var(--neon-blue);
+    color: #000000;
+    font-weight: bold;
+}
+
+.btn-outline-neon {
+    border: 2px solid var(--purple-light);
+    color: var(--purple-light);
+}
+
+.btn-outline-neon:hover {
+    background-color: rgba(171, 150, 255, 0.2);
+    color: #ffffff;
+}
+
+.theme-modal {
+    background-color: var(--purple-mid) !important;
+    border: 4px solid var(--neon-blue) !important;
+    border-radius: 0px !important;
+}
+
+.theme-modal-header {
+    border-bottom: 2px solid var(--purple-light) !important;
+}
+
+.theme-modal-footer {
+    border-top: 2px solid var(--purple-light) !important;
+}
+
+.alert-purple {
+    background-color: rgba(122, 99, 201, 0.3);
+    border: 1px solid var(--purple-light);
+    color: #ffffff;
+}
+
+/* 5. FORM ARCHITECTURE */
+.form-section-container {
+    max-width: 650px;
+}
+
+.form-wrapper {
+    background-color: rgba(11, 7, 62, 0.8);
+    border: 3px dashed var(--synth-pink);
+    box-shadow: 0px 0px 20px rgba(255, 117, 195, 0.15);
+}
+
+.theme-label {
+    font-size: 0.75rem;
+    color: var(--neon-blue);
+}
+
+.custom-input {
+    background-color: #120e54 !important;
+    border: 2px solid var(--purple-light) !important;
+    color: #ffffff !important;
+    border-radius: 0px !important;
+}
+
+.custom-input::placeholder {
+    color: rgba(171, 150, 255, 0.5);
+}
+
+.custom-input:focus {
+    border-color: var(--synth-pink) !important;
+    box-shadow: 0 0 8px var(--synth-pink) !important;
+}
+
+.custom-checkbox {
+    background-color: #120e54;
+    border-radius: 0px !important;
+    border: 2px solid var(--purple-light);
+}
+
+.custom-checkbox:checked {
+    background-color: var(--synth-pink);
+    border-color: var(--synth-pink);
+}
+
+/* Bootstrap Validation Overrides */
+.text-neon-pink { color: var(--synth-pink) !important; font-size: 0.9rem; }
+.text-neon-green { color: var(--neon-green) !important; font-size: 0.9rem; }
+
+.was-validated .form-control:invalid {
+    border-color: var(--synth-pink) !important;
+    background-image: none; 
+}
+
+.was-validated .form-control:valid {
+    border-color: var(--neon-green) !important;
+    background-image: none;
+}
+
+.pixel-font, .navbar-brand, .main-title, .theme-label, .card-heading {
+    font-family: 'Press Start 2P', monospace;
+}
+
+body, .card-text, p {
+    font-family: 'Rajdhani', sans-serif;
+}
